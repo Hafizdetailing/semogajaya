@@ -1,0 +1,199 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+/* NAVIGASI */
+header {
+    background-color: #050d18;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav h2 span {
+    color: #08b9f4;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #08b9f4;
+}
+
+/* BERANDA */
+.beranda {
+    height: 550px;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.65),
+        rgba(0,0,0,0.65)),
+        url("foto 1.jpeg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.isi-beranda {
+    max-width: 750px;
+}
+
+.isi-beranda h1 {
+    font-size: 50px;
+    color: #08b9f4;
+    margin-bottom: 20px;
+}
+
+.isi-beranda p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* TOMBOL */
+.tombol {
+    display: inline-block;
+    background-color: #08b9f4;
+    color: #06111a;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.tombol:hover {
+    background-color: #087eae;
+    color: white;
+}
+
+/* KONTEN */
+.konten {
+    background-color: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+.konten h2 {
+    color: #075b83;
+    border-bottom: 2px solid #08b9f4;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.konten p {
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* LAYANAN */
+.layanan-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #eefaff;
+    padding: 20px;
+    border-left: 4px solid #08b9f4;
+    border-radius: 5px;
+}
+
+.card h3 {
+    color: #075b83;
+    margin-bottom: 10px;
+}
+
+/* HARGA */
+.harga {
+    background-color: #eefaff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 4px solid #08b9f4;
+    border-radius: 5px;
+}
+
+.harga h3 {
+    color: #075b83;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #050d18;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul li {
+        margin-left: 0;
+    }
+
+    .isi-beranda h1 {
+        font-size: 32px;
+    }
+
+    .layanan-container {
+        grid-template-columns: 1fr;
+    }
+
+    .konten {
+        margin: 12px;
+        padding: 20px;
+    }
+}
